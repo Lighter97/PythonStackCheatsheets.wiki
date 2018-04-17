@@ -4,6 +4,7 @@
 ## Docker
 + [Fresh article about Docker](https://habrahabr.ru/post/346634/)
 + [Another article about Docker](https://habrahabr.ru/post/310460/)
++ [My own Docker cheatsheet](../wiki/Docker-Cheatsheet)
 ## Jupyter Notebook
 + [Configuration the Jupyter Notebook to work with Python 3](https://tproger.ru/translations/jupyter-notebook-python-3/)
 + [Work with Jupyter Notebook](https://devpractice.ru/python-lesson-6-work-in-jupyter-notebook/)
