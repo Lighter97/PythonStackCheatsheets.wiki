@@ -1,6 +1,5 @@
 ## SSH
 + [What is the SSH](https://www.hostinger.ru/rukovodstva/chto-takoe-ssh)
-+ [Work with SSH in Python using the paramiko](https://habrahabr.ru/post/150047/)
 ## Docker
 + [Fresh article about Docker](https://habrahabr.ru/post/346634/)
 + [Another article about Docker](https://habrahabr.ru/post/310460/)
@@ -8,6 +7,9 @@
 ## Jupyter Notebook
 + [Configuration the Jupyter Notebook to work with Python 3](https://tproger.ru/translations/jupyter-notebook-python-3/)
 + [Work with Jupyter Notebook](https://devpractice.ru/python-lesson-6-work-in-jupyter-notebook/)
+## Paramiko
++ [Homepage of Paramiko](http://www.paramiko.org/)
++ [Work with SSH in Python using the paramiko](https://habrahabr.ru/post/150047/)
 ## Markdown
 + [Very clear Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 ## Interaction of various technologies
