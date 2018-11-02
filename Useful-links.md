@@ -1,5 +1,7 @@
 ## SSH
 + [What is the SSH](https://www.hostinger.ru/rukovodstva/chto-takoe-ssh)
+## virtualenv
++ [Python and Virtual environment](https://proft.me/2010/04/3/python-i-okruzhenie-virtualenv/)
 ## Docker
 + [Fresh article about Docker](https://habrahabr.ru/post/346634/)
 + [Another article about Docker](https://habrahabr.ru/post/310460/)
